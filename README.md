@@ -1,6 +1,6 @@
 # dd-lock
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/example/dd-lock.svg)](https://pkg.go.dev/github.com/example/dd-lock)
+[![Go Reference](https://pkg.go.dev/badge/github.com/zand0/dd-lock.svg)](https://pkg.go.dev/github.com/zand0/dd-lock)
 
 Production-ready Redis distributed lock for Go 1.18+.
 
@@ -9,7 +9,7 @@ Production-ready Redis distributed lock for Go 1.18+.
 ## Install
 
 ```bash
-go get github.com/example/dd-lock
+go get github.com/zand0/dd-lock
 ```
 
 ## Quick Start
@@ -21,8 +21,8 @@ import (
     "context"
 
     "github.com/redis/go-redis/v9"
-    dlock "github.com/example/dd-lock"
-    dredis "github.com/example/dd-lock/redis"
+    dlock "github.com/zand0/dd-lock"
+    dredis "github.com/zand0/dd-lock/redis"
 )
 
 func main() {

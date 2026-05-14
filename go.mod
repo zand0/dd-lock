@@ -1,4 +1,4 @@
-module github.com/example/dd-lock
+module github.com/zand0/dd-lock
 
 go 1.18
 

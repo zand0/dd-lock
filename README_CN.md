@@ -1,6 +1,6 @@
 # dd-lock
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/example/dd-lock.svg)](https://pkg.go.dev/github.com/example/dd-lock)
+[![Go Reference](https://pkg.go.dev/badge/github.com/zand0/dd-lock.svg)](https://pkg.go.dev/github.com/zand0/dd-lock)
 
 基于 Redis 的生产级 Go 分布式锁，最低支持 Go 1.18。
 
@@ -9,7 +9,7 @@
 ## 安装
 
 ```bash
-go get github.com/example/dd-lock
+go get github.com/zand0/dd-lock
 ```
 
 ## 快速开始
@@ -21,8 +21,8 @@ import (
     "context"
 
     "github.com/redis/go-redis/v9"
-    dlock "github.com/example/dd-lock"
-    dredis "github.com/example/dd-lock/redis"
+    dlock "github.com/zand0/dd-lock"
+    dredis "github.com/zand0/dd-lock/redis"
 )
 
 func main() {

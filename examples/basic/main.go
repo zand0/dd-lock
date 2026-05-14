@@ -8,8 +8,8 @@ import (
 
 	"github.com/redis/go-redis/v9"
 
-	dlock "github.com/example/dd-lock"
-	dredis "github.com/example/dd-lock/redis"
+	dlock "github.com/zand0/dd-lock"
+	dredis "github.com/zand0/dd-lock/redis"
 )
 
 func main() {

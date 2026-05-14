@@ -9,7 +9,7 @@ import (
 
 	"github.com/redis/go-redis/v9"
 
-	dlock "github.com/example/dd-lock"
+	dlock "github.com/zand0/dd-lock"
 )
 
 var _ dlock.Locker = (*Lock)(nil)
